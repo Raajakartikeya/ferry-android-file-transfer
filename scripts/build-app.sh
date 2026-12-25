@@ -16,10 +16,5 @@ if [ ! -f Resources/Ferry.icns ]; then
     rm -rf "$icons"
 fi
 
-rm -rf "$app"
-mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
-cp "$binary" "$app/Contents/MacOS/Ferry"
-cp Resources/Info.plist "$app/Contents/Info.plist"
-cp Resources/Ferry.icns "$app/Contents/Resources/"
-codesign --force --sign - "$app"
+./scripts/bundle.sh "$binary" "$app"
 echo "Built $app"
