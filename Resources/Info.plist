@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>Ferry</string>
+	<key>CFBundleIconFile</key><string>Ferry</string>
+	<key>CFBundleIdentifier</key><string>local.ferry.app</string>
+	<key>CFBundleName</key><string>Ferry</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>1.0</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+	<key>LSMinimumSystemVersion</key><string>14.0</string>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSPrincipalClass</key><string>NSApplication</string>
+	<key>NSLocalNetworkUsageDescription</key><string>Ferry exchanges files with your phone over your Wi-Fi network.</string>
+	<key>NSDownloadsFolderUsageDescription</key><string>Ferry saves files from your phone here.</string>
+	<key>NSDocumentsFolderUsageDescription</key><string>Ferry copies files you choose between here and your phone.</string>
+	<key>NSDesktopFolderUsageDescription</key><string>Ferry copies files you choose between here and your phone.</string>
+	<key>NSRemovableVolumesUsageDescription</key><string>Ferry copies files you choose between here and your phone.</string>
+</dict>
+</plist>
