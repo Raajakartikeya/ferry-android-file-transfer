@@ -88,6 +88,10 @@ To try the interface without a phone, start a debug build with a simulated one:
 ./scripts/build-app.sh debug && open -n build/debug/Ferry.app --args --demo
 ```
 
+## License
+
+[MIT](LICENSE). You can use, change and share Ferry, including commercially, as long as you keep the license notice.
+
 ---
 
 Ferry is an independent project, not affiliated with Google or Apple. Android is a trademark of Google LLC.
